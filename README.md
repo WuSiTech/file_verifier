@@ -8,6 +8,8 @@ Sorry for being careless with the code; I can't find the original source code on
 
 Anyway, it's just a simple tool—just use it.
 
+#SEE RELEASES
+
 Usage:
 
   v file
