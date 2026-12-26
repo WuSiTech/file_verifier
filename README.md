@@ -1,22 +1,24 @@
 # file_verifier
 
-A CLI tool which can calculate MD5, SHA1/256 and CRC and compare file and hash.
+This is a CLI tool that can calculate MD5, SHA-1/SHA-256, and CRC checksums and compare a file against a hash.
 
-I suggest you copying the exe to C:\Windows or add in the system path in order to use it everywhere. :) 
+I suggest copying the .exe to C:\Windows or adding its directory to the system PATH so you can use it anywhere. :)
 
-Sorry for my careless to the code, I can't find the original code in my PC. :(
+Sorry for being careless with the code; I can't find the original source code on my PC. :(
 
-Anyway, it is just a simple tool, just use it.
+Anyway, it's just a simple tool—just use it.
 
 Usage:
 
-  v <file>
+  v file
     
-  v -md5|-sha1|-sha256|-crc <file>
+  v -md5|-sha1|-sha256|-crc file
     
-  v <file> "<string>"
+  v <file> "string"
   
-  v -algo <file> "<string>"
+  v -algo file "string"
   
-  v -algo "<string>" <file>
-    
+  v -algo "string" file
+
+    string = file_hash
+    file is file . :D
