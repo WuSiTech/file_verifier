@@ -1,4 +1,5 @@
 # file_verifier
+# SEE RELEASES
 
 This is a CLI tool that can calculate MD5, SHA-1/SHA-256, and CRC checksums and compare a file against a hash.
 
@@ -7,8 +8,6 @@ I suggest copying the .exe to C:\Windows or adding its directory to the system P
 Sorry for being careless with the code; I can't find the original source code on my PC. :(
 
 Anyway, it's just a simple tool—just use it.
-
-#SEE RELEASES
 
 Usage:
 
